@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a3172a57.css",
+    "main.js": "/static/js/main.f9959460.js",
+    "static/js/453.7373d53b.chunk.js": "/static/js/453.7373d53b.chunk.js",
+    "static/media/bg2.jpg": "/static/media/bg2.56e54f77ee4a8798ced9.jpg",
+    "static/media/image1.png": "/static/media/image1.3169e3443ea5bfdeaef1.png",
+    "static/media/bg3.png": "/static/media/bg3.623df91f8aae79b018f8.png",
+    "static/media/bg5.jpg": "/static/media/bg5.38b0cd3377bee127e3aa.jpg",
+    "static/media/bg1.jpg": "/static/media/bg1.7341d07cac7da8adf4b3.jpg",
+    "static/media/logo.jpg": "/static/media/logo.e450486ec5b41b2ff057.jpg",
+    "static/media/innovation-diagram.jpg": "/static/media/innovation-diagram.b1b900382180489afc5b.jpg",
+    "index.html": "/index.html",
+    "main.a3172a57.css.map": "/static/css/main.a3172a57.css.map",
+    "main.f9959460.js.map": "/static/js/main.f9959460.js.map",
+    "453.7373d53b.chunk.js.map": "/static/js/453.7373d53b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a3172a57.css",
+    "static/js/main.f9959460.js"
+  ]
+}
